@@ -1,0 +1,20 @@
+[03:09:07] service started pid=10480 log=<repo>
+[03:09:23] CLI _1800_Florence2_CLI exit=0 (16s)
+[03:09:35] GUI _1801_Florence2_Studio exit= pass=True passed=1/1 (13s)
+[03:09:56] GUI _1802_Florence2_DetailLadder exit= pass=True passed=3/3 (21s)
+[03:10:12] GUI _1803_Florence2_Batch exit= pass=True passed=2/2 (16s)
+[03:11:17] GUI _1804_Florence2_Compare exit= pass=True passed=6/6 (65s)
+[03:11:30] GUI _1805_Florence2_Gallery exit= pass=True passed=1/1 (13s)
+[03:11:42] GUI _1806_Florence2_Diag exit= pass=True passed=9/9 (12s)
+[03:11:54] GUI _1807_Florence2_CaptionCards exit= pass=True passed=1/1 (13s)
+[03:12:10] GUI _1808_Florence2_AlbumLab exit= pass=True passed=2/2 (15s)
+[03:12:10] SUMMARY zCaption-Florence2: total=9 failed=8
+--- later rerun after fix ---
+[03:19:52] florence2 compare-only
+[03:20:02] service started pid=6444 log=<repo>
+[03:21:13] GUI _1804_Florence2_Compare exit= pass=True passed=6/6 (70s)
+[03:21:13] SUMMARY zCaption-Florence2: total=1 failed=1
+[03:42:14] studio zCaption-Florence2
+[03:42:25] service started pid=5556 log=<repo>
+[03:42:46] GUI _1801_Florence2_Studio exit= pass=True passed=1/1 (20s)
+[03:42:46] SUMMARY zCaption-Florence2: total=1 failed=1

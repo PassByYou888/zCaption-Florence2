@@ -1,0 +1,484 @@
+{
+  "repo": "zCaption-Florence2",
+  "generated_at": "2026-12-26 03:50:29",
+  "demos": [
+    {
+      "demo": "_1800_Florence2_CLI",
+      "kind": "cli",
+      "passed": 1,
+      "total": 1,
+      "all_pass": true,
+      "model": "florence-2-base",
+      "task": "caption",
+      "sec": 16,
+      "checks": [],
+      "captions": [
+        {
+          "model": "florence-2-base",
+          "task": "caption",
+          "caption": "A woman walking her dogs through the woods.",
+          "ok": true,
+          "elapsed_ms": 2659.3,
+          "wall_ms": 10453.0,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [],
+      "exe_bytes": 794624,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1800_Florence2_CLI_result.json",
+      "run_log": "source-data/demo/_1800_Florence2_CLI_run.log"
+    },
+    {
+      "demo": "_1801_Florence2_Studio",
+      "kind": "gui",
+      "passed": 1,
+      "total": 1,
+      "all_pass": true,
+      "model": "florence-2-base",
+      "task": "caption",
+      "sec": 20,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-Florence2 service already running at ipc:caption"
+        },
+        {
+          "name": "model_list",
+          "ok": true,
+          "detail": "models=2"
+        },
+        {
+          "name": "caption",
+          "ok": true,
+          "detail": "florence-2-base / caption"
+        }
+      ],
+      "captions": [
+        {
+          "model": "florence-2-base",
+          "task": "caption",
+          "caption": "A woman walking her dogs through the woods.",
+          "ok": true,
+          "elapsed_ms": 3018.1,
+          "wall_ms": 9926.9,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1801_florence2_studio.png",
+          "exists": true,
+          "bytes": 316975
+        }
+      ],
+      "exe_bytes": 13764096,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1801_Florence2_Studio_result.json",
+      "run_log": "source-data/demo/_1801_Florence2_Studio_run.log"
+    },
+    {
+      "demo": "_1802_Florence2_DetailLadder",
+      "kind": "gui",
+      "passed": 3,
+      "total": 3,
+      "all_pass": true,
+      "model": "florence-2-base",
+      "task": "caption,detailed,more_detailed",
+      "sec": 21,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-Florence2 service already running at ipc:caption"
+        },
+        {
+          "name": "three_tasks",
+          "ok": true,
+          "detail": "caption,detailed,more_detailed"
+        }
+      ],
+      "captions": [
+        {
+          "model": "florence-2-base",
+          "task": "caption",
+          "caption": "A woman walking her dogs through the woods.",
+          "ok": true,
+          "elapsed_ms": 2573.6,
+          "wall_ms": 2590.6,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "florence-2-base",
+          "task": "detailed",
+          "caption": "In this image we can see a woman standing on the ground and holding the belts of the dogs. We can also see some grass, a group of trees and the sky which looks cloudy.",
+          "ok": true,
+          "elapsed_ms": 3442.4,
+          "wall_ms": 3456.4,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "florence-2-base",
+          "task": "more_detailed",
+          "caption": "A woman in a black shirt and white pants is walking her dogs. There are four dogs in front of her. The dogs are black, white and brown. The woman is holding a leash that is attached to the dogs. The ground under the woman is covered in dry grass. There is a lot of trees behind the woman.",
+          "ok": true,
+          "elapsed_ms": 4643.1,
+          "wall_ms": 4660.6,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1802_florence2_detailladder.png",
+          "exists": true,
+          "bytes": 332748
+        }
+      ],
+      "exe_bytes": 13755392,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1802_Florence2_DetailLadder_result.json",
+      "run_log": "source-data/demo/_1802_Florence2_DetailLadder_run.log"
+    },
+    {
+      "demo": "_1803_Florence2_Batch",
+      "kind": "gui",
+      "passed": 2,
+      "total": 2,
+      "all_pass": true,
+      "model": "florence-2-base",
+      "task": "caption",
+      "sec": 16,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-Florence2 service already running at ipc:caption"
+        },
+        {
+          "name": "image_count",
+          "ok": true,
+          "detail": "images=2"
+        }
+      ],
+      "captions": [
+        {
+          "model": "florence-2-base",
+          "task": "caption",
+          "caption": "A woman walking her dogs through the woods.",
+          "ok": true,
+          "elapsed_ms": 2805.7,
+          "wall_ms": 2841.9,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "florence-2-base",
+          "task": "caption",
+          "caption": "A brown dog on a leash being walked by a person.",
+          "ok": true,
+          "elapsed_ms": 2832.8,
+          "wall_ms": 2854.0,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1803_florence2_batch.png",
+          "exists": true,
+          "bytes": 84659
+        }
+      ],
+      "exe_bytes": 14158848,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1803_Florence2_Batch_result.json",
+      "run_log": "source-data/demo/_1803_Florence2_Batch_run.log"
+    },
+    {
+      "demo": "_1804_Florence2_Compare",
+      "kind": "gui",
+      "passed": 6,
+      "total": 6,
+      "all_pass": true,
+      "model": "all",
+      "task": "compare",
+      "sec": 65,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-Florence2 service already running at ipc:caption"
+        },
+        {
+          "name": "combos",
+          "ok": true,
+          "detail": "combos=6"
+        }
+      ],
+      "captions": [
+        {
+          "model": "florence-2-base",
+          "task": "caption",
+          "caption": "A woman walking her dogs through the woods.",
+          "ok": true,
+          "elapsed_ms": 2796.1,
+          "wall_ms": 9765.1,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "florence-2-base",
+          "task": "detailed",
+          "caption": "In this image we can see a woman standing on the ground and holding the belts of the dogs. We can also see some grass, a group of trees and the sky which looks cloudy.",
+          "ok": true,
+          "elapsed_ms": 3523.5,
+          "wall_ms": 3541.0,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "florence-2-base",
+          "task": "more_detailed",
+          "caption": "A woman in a black shirt and white pants is walking her dogs. There are four dogs in front of her. The dogs are black, white and brown. The woman is holding a leash that is attached to the dogs. The ground under the woman is covered in dry grass. There is a lot of trees behind the woman.",
+          "ok": true,
+          "elapsed_ms": 4757.8,
+          "wall_ms": 4774.0,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "florence-2-large",
+          "task": "caption",
+          "caption": "A woman walking three dogs on leashes through the woods.",
+          "ok": true,
+          "elapsed_ms": 8448.3,
+          "wall_ms": 20177.8,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "florence-2-large",
+          "task": "detailed",
+          "caption": "In this image I can see a woman wearing black t shirt and white pant is standing on the ground and holding the belts of four dogs which are black, white and brown in color. In the background there are few trees and the sky.",
+          "ok": true,
+          "elapsed_ms": 10285.7,
+          "wall_ms": 10299.2,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "florence-2-large",
+          "task": "more_detailed",
+          "caption": "A woman is walking her dogs in the woods. She is wearing a black shirt and white pants. The dogs are all on leashes. One of the dogs is black and white. The trees behind the woman are tall and green.",
+          "ok": true,
+          "elapsed_ms": 10884.6,
+          "wall_ms": 10900.8,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1804_florence2_compare.png",
+          "exists": true,
+          "bytes": 92662
+        }
+      ],
+      "exe_bytes": 14148096,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1804_Florence2_Compare_result.json",
+      "run_log": "source-data/demo/_1804_Florence2_Compare_run.log"
+    },
+    {
+      "demo": "_1805_Florence2_Gallery",
+      "kind": "gui",
+      "passed": 1,
+      "total": 1,
+      "all_pass": true,
+      "model": "florence-2-base",
+      "task": "caption",
+      "sec": 13,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-Florence2 service already running at ipc:caption"
+        },
+        {
+          "name": "gallery_count",
+          "ok": true,
+          "detail": "images=2"
+        }
+      ],
+      "captions": [
+        {
+          "model": "florence-2-base",
+          "task": "caption",
+          "caption": "A woman walking her dogs through the woods.",
+          "ok": true,
+          "elapsed_ms": 2493.5,
+          "wall_ms": 2506.9,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1805_florence2_gallery.png",
+          "exists": true,
+          "bytes": 464112
+        }
+      ],
+      "exe_bytes": 13752320,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1805_Florence2_Gallery_result.json",
+      "run_log": "source-data/demo/_1805_Florence2_Gallery_run.log"
+    },
+    {
+      "demo": "_1806_Florence2_Diag",
+      "kind": "gui",
+      "passed": 9,
+      "total": 9,
+      "all_pass": true,
+      "model": "florence-2-base",
+      "task": "caption",
+      "sec": 12,
+      "checks": [],
+      "captions": [
+        {
+          "model": "florence-2-base",
+          "task": "caption",
+          "caption": "A woman walking her dogs through the woods.",
+          "ok": true,
+          "elapsed_ms": 2369.5,
+          "wall_ms": 2386.6,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1806_florence2_diag.png",
+          "exists": true,
+          "bytes": 92393
+        }
+      ],
+      "exe_bytes": 13683200,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1806_Florence2_Diag_result.json",
+      "run_log": "source-data/demo/_1806_Florence2_Diag_run.log"
+    },
+    {
+      "demo": "_1807_Florence2_CaptionCards",
+      "kind": "gui",
+      "passed": 1,
+      "total": 1,
+      "all_pass": true,
+      "model": "florence-2-base",
+      "task": "caption",
+      "sec": 13,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-Florence2 service already running at ipc:caption"
+        },
+        {
+          "name": "card_saved",
+          "ok": true,
+          "detail": "<repo>"
+        }
+      ],
+      "captions": [
+        {
+          "model": "florence-2-base",
+          "task": "caption",
+          "caption": "A woman walking her dogs through the woods.",
+          "ok": true,
+          "elapsed_ms": 2565.6,
+          "wall_ms": 2586.3,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1807_florence2_captioncards.png",
+          "exists": true,
+          "bytes": 411316
+        }
+      ],
+      "exe_bytes": 13744640,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1807_Florence2_CaptionCards_result.json",
+      "artifacts": [
+        "source-data/demo/_1807_Florence2_CaptionCards_card.md"
+      ],
+      "run_log": "source-data/demo/_1807_Florence2_CaptionCards_run.log"
+    },
+    {
+      "demo": "_1808_Florence2_AlbumLab",
+      "kind": "gui",
+      "passed": 2,
+      "total": 2,
+      "all_pass": true,
+      "model": "florence-2-base",
+      "task": "caption",
+      "sec": 15,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-Florence2 service already running at ipc:caption"
+        },
+        {
+          "name": "album_saved",
+          "ok": true,
+          "detail": "<repo>"
+        }
+      ],
+      "captions": [
+        {
+          "model": "florence-2-base",
+          "task": "caption",
+          "caption": "A woman walking her dogs through the woods.",
+          "ok": true,
+          "elapsed_ms": 2610.7,
+          "wall_ms": 2627.3,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "florence-2-base",
+          "task": "caption",
+          "caption": "A brown dog on a leash being walked by a person.",
+          "ok": true,
+          "elapsed_ms": 2594.0,
+          "wall_ms": 2610.6,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1808_florence2_albumlab.png",
+          "exists": true,
+          "bytes": 93287
+        }
+      ],
+      "exe_bytes": 13733376,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1808_Florence2_AlbumLab_result.json",
+      "artifacts": [
+        "source-data/demo/_1808_Florence2_AlbumLab_album.md"
+      ],
+      "run_log": "source-data/demo/_1808_Florence2_AlbumLab_run.log"
+    }
+  ]
+}

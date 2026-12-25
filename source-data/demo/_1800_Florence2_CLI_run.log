@@ -1,0 +1,11 @@
+zCaption-Florence2 CLI demo, endpoint=ipc:caption
+image: <repo> (240858 bytes)
+requested: model= task=caption
+service ready in 2125 ms: zCaption-Florence2 service already running at ipc:caption
+info: zCaption-Florence2 1.0.0  app=Caption  default=florence-2-base  models=2  ready=0  captions=0  fail=0
+  model: florence-2-base  [stopped]  Florence-2-base-ft (Microsoft, PyTorch)  device=cpu
+  model: florence-2-large  [stopped]  Florence-2-large-ft (Microsoft, PyTorch)  device=cpu
+caption[florence-2-base / caption]: A woman walking her dogs through the woods.
+inference 2.66 s, wall 10.45 s, image 1280x853, device cpu
+result json: <repo>
+run log: <repo>  (True)

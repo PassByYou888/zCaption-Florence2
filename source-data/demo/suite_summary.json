@@ -1,0 +1,78 @@
+{
+  "repo": "zCaption-Florence2",
+  "generated_at": "2026-12-26 03:50:29",
+  "demos": [
+    {
+      "demo": "_1800_Florence2_CLI",
+      "kind": "cli",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=1/1",
+      "sec": 16
+    },
+    {
+      "demo": "_1801_Florence2_Studio",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=1/1",
+      "sec": 20
+    },
+    {
+      "demo": "_1802_Florence2_DetailLadder",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=3/3",
+      "sec": 21
+    },
+    {
+      "demo": "_1803_Florence2_Batch",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=2/2",
+      "sec": 16
+    },
+    {
+      "demo": "_1804_Florence2_Compare",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=6/6",
+      "sec": 65
+    },
+    {
+      "demo": "_1805_Florence2_Gallery",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=1/1",
+      "sec": 13
+    },
+    {
+      "demo": "_1806_Florence2_Diag",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=9/9",
+      "sec": 12
+    },
+    {
+      "demo": "_1807_Florence2_CaptionCards",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=1/1",
+      "sec": 13
+    },
+    {
+      "demo": "_1808_Florence2_AlbumLab",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=2/2",
+      "sec": 15
+    }
+  ]
+}

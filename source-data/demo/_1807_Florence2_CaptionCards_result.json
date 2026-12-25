@@ -1,0 +1,15 @@
+{
+  "demo": "captioncards",
+  "model": "florence-2-base",
+  "task": "caption",
+  "image": "<repo>",
+  "service_ok": true,
+  "service": "zCaption-Florence2 service already running at ipc:caption",
+  "passed": 1,
+  "total": 1,
+  "all_pass": true,
+  "results": [{"ok":true,"caption":"A woman walking her dogs through the woods.","model":"florence-2-base","task":"caption","device":"cpu","image_width":1280,"image_height":853,"max_new_tokens":96,"elapsed_ms":2565.6,"wall_ms":2586.3,"error_code":"","error_message":""}],
+  "extra": {"checks":[{"name":"service_ready","ok":true,"detail":"zCaption-Florence2 service already running at ipc:caption"},{"name":"card_saved","ok":true,"detail":"<repo>"}]},
+  "screenshot": "<repo>",
+  "log_file": "<repo>"
+}

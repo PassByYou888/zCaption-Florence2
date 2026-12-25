@@ -1,0 +1,15 @@
+{
+  "demo": "detailladder",
+  "model": "florence-2-base",
+  "task": "caption,detailed,more_detailed",
+  "image": "<repo>",
+  "service_ok": true,
+  "service": "zCaption-Florence2 service already running at ipc:caption",
+  "passed": 3,
+  "total": 3,
+  "all_pass": true,
+  "results": [{"ok":true,"caption":"A woman walking her dogs through the woods.","model":"florence-2-base","task":"caption","device":"cpu","image_width":1280,"image_height":853,"max_new_tokens":96,"elapsed_ms":2573.6,"wall_ms":2590.6,"error_code":"","error_message":""},{"ok":true,"caption":"In this image we can see a woman standing on the ground and holding the belts of the dogs. We can also see some grass, a group of trees and the sky which looks cloudy.","model":"florence-2-base","task":"detailed","device":"cpu","image_width":1280,"image_height":853,"max_new_tokens":96,"elapsed_ms":3442.4,"wall_ms":3456.4,"error_code":"","error_message":""},{"ok":true,"caption":"A woman in a black shirt and white pants is walking her dogs. There are four dogs in front of her. The dogs are black, white and brown. The woman is holding a leash that is attached to the dogs. The ground under the woman is covered in dry grass. There is a lot of trees behind the woman.","model":"florence-2-base","task":"more_detailed","device":"cpu","image_width":1280,"image_height":853,"max_new_tokens":96,"elapsed_ms":4643.1,"wall_ms":4660.6,"error_code":"","error_message":""}],
+  "extra": {"checks":[{"name":"service_ready","ok":true,"detail":"zCaption-Florence2 service already running at ipc:caption"},{"name":"three_tasks","ok":true,"detail":"caption,detailed,more_detailed"}]},
+  "screenshot": "<repo>",
+  "log_file": "<repo>"
+}

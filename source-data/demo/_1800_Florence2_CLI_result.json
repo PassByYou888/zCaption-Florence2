@@ -1,0 +1,26 @@
+{
+  "ok" : true,
+  "image" : "<repo>",
+  "model" : "",
+  "task" : "caption",
+  "error_code" : "",
+  "caption" : "A woman walking her dogs through the woods.",
+  "data" : {
+    "model" : "florence-2-base",
+    "task" : "caption",
+    "device" : "cpu",
+    "elapsed_ms" : 2.6593000000000002E+003,
+    "wall_ms" : 1.0453000000000000E+004,
+    "image_width" : 1280,
+    "image_height" : 853,
+    "max_new_tokens" : 96
+  },
+  "service" : {
+    "ok" : true,
+    "version" : "1.0.0",
+    "endpoint" : "ipc:caption",
+    "default_model" : "florence-2-base",
+    "summary" : "zCaption-Florence2 1.0.0  app=Caption  default=florence-2-base  models=2  ready=0  captions=0  fail=0"
+  },
+  "total_ms" : 1.4531000000000000E+004
+}
