@@ -46,3 +46,5 @@ Both are real photographs; no AI-generated image is presented as a real scene.
 - `screenshots/1806_florence2_diag.png` - Service health check (_1806_Florence2_Diag)
 - `screenshots/1807_florence2_captioncards.png` - Shareable caption card (_1807_Florence2_CaptionCards)
 - `screenshots/1808_florence2_albumlab.png` - Album narrative (_1808_Florence2_AlbumLab)
+
+Additional state captures sit next to each main screenshot: `<stem>_ready.png` is the window settled right after launch (service ready, before the run), and for image demos `<stem>_small_dog.png` is the same demo run on `demos\assets\small_dog.jpg`.

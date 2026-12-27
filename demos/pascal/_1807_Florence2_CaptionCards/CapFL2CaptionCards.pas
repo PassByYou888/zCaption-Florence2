@@ -298,9 +298,9 @@ begin
             '-- ' + CDemoTitle + ' · ' + FormatDateTime('yyyy-mm-dd hh:nn:ss', Now) + #13#10;
           MemoCard.Text := FCardText;
           if WriteFileTextUtf8(FCardPath, FCardText) then
-            AddLog('card saved: ' + FCardPath)
+            AddLog('card saved: ' + CapDisplayPath(FCardPath))
           else
-            AddLog('card save failed: ' + FCardPath);
+            AddLog('card save failed: ' + CapDisplayPath(FCardPath));
         end
       else
         begin
@@ -325,9 +325,9 @@ begin
       Exit;
     end;
   if WriteFileTextUtf8(FCardPath, FCardText) then
-    AddLog('card saved: ' + FCardPath)
+    AddLog('card saved: ' + CapDisplayPath(FCardPath))
   else
-    AddLog('card save failed: ' + FCardPath);
+    AddLog('card save failed: ' + CapDisplayPath(FCardPath));
 end;
 
 procedure TFL2CaptionCards.FinishAuto;
