@@ -13,6 +13,7 @@ object TFL2Gallery: TFL2Gallery
   Font.Charset = DEFAULT_CHARSET
   Font.Color = 3547164
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   Font.Style = []
   Position = poScreenCenter
@@ -49,6 +50,7 @@ object TFL2Gallery: TFL2Gallery
       Caption = 'Florence-2 Aurora · 图库浏览描述 / Gallery'
       Font.Color = 16775157
       Font.Height = -28
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentFont = False
@@ -64,6 +66,7 @@ object TFL2Gallery: TFL2Gallery
       Caption = 'FLORENCE-2 · LingoFuse ipc:caption'
       Font.Color = 14476464
       Font.Height = -15
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -77,6 +80,7 @@ object TFL2Gallery: TFL2Gallery
       Caption = '用途：把图片目录当作小图库浏览，逐张查看原图并即时生成描述。点击路径：1. 在左侧列表点选图片；2. 中间预览原图；3. 点击 [描述所选图片]；4. 在 [描述 / Caption] 面板查看文字与耗时。命令行 --auto 自动描述图库第一张。'
       Font.Color = 16178902
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True

@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapFL2Studio;
+{$R *.res}
 
 var
   FL2StudioForm: TFL2Studio;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'Florence-2 Aurora · 单图描述工作台 / Studio';
   Application.CreateForm(TFL2Studio, FL2StudioForm);

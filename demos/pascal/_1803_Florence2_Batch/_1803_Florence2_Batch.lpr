@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapFL2Batch;
+{$R *.res}
 
 var
   FL2BatchForm: TFL2Batch;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'Florence-2 Aurora · 批量描述队列 / Batch';
   Application.CreateForm(TFL2Batch, FL2BatchForm);

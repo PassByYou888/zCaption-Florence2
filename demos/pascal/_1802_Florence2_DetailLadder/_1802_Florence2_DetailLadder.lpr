@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapFL2DetailLadder;
+{$R *.res}
 
 var
   FL2DetailLadderForm: TFL2DetailLadder;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'Florence-2 Aurora · 三档详细度阶梯 / DetailLadder';
   Application.CreateForm(TFL2DetailLadder, FL2DetailLadderForm);

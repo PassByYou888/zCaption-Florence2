@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapFL2Compare;
+{$R *.res}
 
 var
   FL2CompareForm: TFL2Compare;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'Florence-2 Aurora · 同图多模型对比 / Compare';
   Application.CreateForm(TFL2Compare, FL2CompareForm);

@@ -13,6 +13,7 @@ object TFL2CaptionCards: TFL2CaptionCards
   Font.Charset = DEFAULT_CHARSET
   Font.Color = 3547164
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   Font.Style = []
   Position = poScreenCenter
@@ -49,6 +50,7 @@ object TFL2CaptionCards: TFL2CaptionCards
       Caption = 'Florence-2 Aurora · 图文卡片 / CaptionCards'
       Font.Color = 16775157
       Font.Height = -28
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentFont = False
@@ -64,6 +66,7 @@ object TFL2CaptionCards: TFL2CaptionCards
       Caption = 'FLORENCE-2 · LingoFuse ipc:caption'
       Font.Color = 14476464
       Font.Height = -15
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -77,6 +80,7 @@ object TFL2CaptionCards: TFL2CaptionCards
       Caption = '用途：把一张图的描述包装成可分享的 Markdown 图文卡片（含模型、任务、耗时与引言式描述）。点击路径：1. 选择图片与模型；2. 点击 [生成图文卡片]；3. 中间面板预览卡片文案，点击 [保存卡片 .md] 可再次保存；卡片自动存为 _card.md。命令行 --auto 自动生成并保存。'
       Font.Color = 16178902
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True

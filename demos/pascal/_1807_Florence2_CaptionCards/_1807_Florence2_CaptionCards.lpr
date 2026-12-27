@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapFL2CaptionCards;
+{$R *.res}
 
 var
   FL2CaptionCardsForm: TFL2CaptionCards;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'Florence-2 Aurora · 图文卡片 / CaptionCards';
   Application.CreateForm(TFL2CaptionCards, FL2CaptionCardsForm);

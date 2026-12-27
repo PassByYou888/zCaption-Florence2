@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapFL2AlbumLab;
+{$R *.res}
 
 var
   FL2AlbumLabForm: TFL2AlbumLab;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'Florence-2 Aurora · 相册说明 / AlbumLab';
   Application.CreateForm(TFL2AlbumLab, FL2AlbumLabForm);
